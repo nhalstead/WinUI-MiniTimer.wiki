@@ -1,0 +1,2 @@
+To Set an audio File you can Just Click "Define Audio" and Just Select Any Format Supported by Windows Media Player.
+- If you want a more permittee solution replace the "alarm_sound.wav" file with your own WAV file with the same name.
